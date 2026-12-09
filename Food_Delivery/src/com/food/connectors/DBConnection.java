@@ -7,9 +7,9 @@ import java.sql.SQLException;
 public class DBConnection {
 	
 	public static Connection getConnection() {
-		String url = "jdbc:mysql://localhost:3306/studentapp";
+		String url = "jdbc:mysql://localhost:3306/food_delivery_db";
 		String user = "root";
-		String pass = "Misba@09";
+		String pass = "1234";
 		Connection con = null;
 
 		try {

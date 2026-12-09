@@ -48,9 +48,9 @@ public class Customer {
 	}
 	@Override
 	public String toString() {
-		return "Customer [customerId=" + customerId + ", name=" + name + ", email=" + email + ", password=" + password
-				+ ", phone=" + phone + ", address=" + address + "]";
+		return "Customer [customerId=" + customerId + ", name=" + name + ", email=" + email + ", phone=" + phone
+				+ ", address=" + address + "]";
 	}
-	 
+
 
 }
