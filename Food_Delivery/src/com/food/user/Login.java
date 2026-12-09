@@ -40,7 +40,7 @@ public class Login {
                 switch (choice) {
 
                 case 1:
-//                    ViewFood.viewFood();
+                    ViewFood.viewFood();
                     break;
 
                 case 2:
