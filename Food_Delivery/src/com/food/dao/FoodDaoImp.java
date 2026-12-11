@@ -24,6 +24,7 @@ public class FoodDaoImp implements FoodDao {
 
         PreparedStatement ps = null;
         ResultSet rs = null;
+        Food_Item f = null;
 
         ArrayList<Food_Item> foodList = new ArrayList<>();
 
@@ -35,7 +36,7 @@ public class FoodDaoImp implements FoodDao {
 
             while (rs.next()) {
 
-                Food_Item f = new Food_Item();
+                 f = new Food_Item();
 
                 f.setFood_id(rs.getInt("food_id"));
                 f.setFood_name(rs.getString("food_name"));

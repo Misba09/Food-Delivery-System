@@ -35,7 +35,7 @@ public class AdminDaoImp implements AdminDao {
 
             rs = ps.executeQuery();
 
-            if (rs.next()) {
+            if (rs.next()) { // to traverse
 
                 a = new Admin();
 

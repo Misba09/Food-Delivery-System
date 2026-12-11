@@ -32,6 +32,7 @@ public class Login {
             while (true) {
 
                 System.out.println("\n>>> CUSTOMER MENU <<<");
+                System.out.println("\n >>> CUSTOMER MENU <<<");
                 System.out.println("1. View Food Items");
                 System.out.println("2. Logout");
 
