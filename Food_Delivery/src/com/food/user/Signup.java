@@ -4,41 +4,36 @@ package com.food.user;
 import java.util.Scanner;
 
 import com.food.dao.CustomerDaoImp;
+import com.food.dao.CustomerDao;
 import com.food.dto.Customer;
 
 public class Signup {
 
     public static void signup() {
+    	
+    	Customer c = new Customer();
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("\n===== CUSTOMER SIGNUP =====");
+        System.out.println("\n>>> CUSTOMER SIGNUP <<<");
 
         System.out.print("Enter Name: ");
-        String name = sc.nextLine();
+        c.setName(sc.next());
 
         System.out.print("Enter Email: ");
-        String email = sc.nextLine();
+        c.setEmail(sc.next());
 
         System.out.print("Enter Password: ");
-        String password = sc.nextLine();
+        c.setPassword(sc.next());
 
         System.out.print("Enter Phone: ");
-        long phone = sc.nextLong();
+        c.setPhone(sc.nextLong());
         sc.nextLine();
 
         System.out.print("Enter Address: ");
-        String address = sc.nextLine();
+        c.setAddress(sc.nextLine());
 
-        Customer c = new Customer();
-
-        c.setName(name);
-        c.setEmail(email);
-        c.setPassword(password);
-        c.setPhone(phone);
-        c.setAddress(address);
-
-        CustomerDaoImp dao = new CustomerDaoImp();
+        CustomerDao dao = new CustomerDaoImp();
 
         boolean result = dao.registerCustomer(c);
 

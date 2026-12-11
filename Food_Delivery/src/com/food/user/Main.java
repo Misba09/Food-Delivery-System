@@ -11,7 +11,7 @@ public class Main {
 
         while (true) {
 
-            System.out.println("\n===== FOOD DELIVERY SYSTEM =====");
+            System.out.println("\n>>> FOOD DELIVERY SYSTEM <<<");
             System.out.println("1. Customer Signup");
             System.out.println("2. Customer Login");
             System.out.println("3. Admin Login");
