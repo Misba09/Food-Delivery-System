@@ -32,7 +32,7 @@ public class Main {
                 break;
 
             case 3:
-//                AdminLogin.adminLogin();
+                AdminLogin.adminLogin();
                 break;
 
             case 4:

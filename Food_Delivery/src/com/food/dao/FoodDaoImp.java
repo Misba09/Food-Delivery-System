@@ -53,4 +53,60 @@ public class FoodDaoImp implements FoodDao {
 
         return foodList;
     }
+
+    @Override
+    public boolean addFoodItem(Food_Item f) {
+
+        boolean status = false;
+
+        try {
+            String query = "INSERT INTO food_items "
+                    + "(food_name, description, price, category, availability) "
+                    + "VALUES (?, ?, ?, ?, ?)";
+
+            PreparedStatement ps = con.prepareStatement(query);
+
+            ps.setString(1, f.getFood_name());
+            ps.setString(2, f.getDescription());
+            ps.setBigDecimal(3, f.getPrice());
+            ps.setString(4, f.getCategory());
+            ps.setBoolean(5, f.isAvailablity());
+
+            int i = ps.executeUpdate();
+
+            if (i > 0) {
+                status = true;
+            }
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+
+        return status;
+    }
+
+    @Override
+    public boolean deleteFoodItem(int foodId) {
+
+        boolean status = false;
+
+        try {
+            String query = "DELETE FROM food_items WHERE food_id = ?";
+
+            PreparedStatement ps = con.prepareStatement(query);
+
+            ps.setInt(1, foodId);
+
+            int i = ps.executeUpdate();
+
+            if (i > 0) {
+                status = true;
+            }
+
+        } catch (Exception e) {
+            e.printStackTrace();
+        }
+
+        return status;
+    }
 }
