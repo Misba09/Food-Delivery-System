@@ -3,6 +3,7 @@ package com.food.user;
 
 import java.util.Scanner;
 
+import com.food.dao.AdminDao;
 import com.food.dao.AdminDaoImp;
 import com.food.dto.Admin;
 
@@ -12,7 +13,7 @@ public class AdminLogin {
 
         Scanner sc = new Scanner(System.in);
 
-        System.out.println("\n===== ADMIN LOGIN =====");
+        System.out.println("\n >>> ADMIN LOGIN <<<");
 
         System.out.print("Enter Username: ");
         String username = sc.nextLine();
@@ -20,7 +21,7 @@ public class AdminLogin {
         System.out.print("Enter Password: ");
         String password = sc.nextLine();
 
-        AdminDaoImp dao = new AdminDaoImp();
+        AdminDao dao = new AdminDaoImp();
 
         Admin a = dao.adminLogin(username, password);
 
@@ -31,7 +32,7 @@ public class AdminLogin {
 
             while (true) {
 
-                System.out.println("\n===== ADMIN MENU =====");
+                System.out.println("\n >>> ADMIN MENU <<<");
                 System.out.println("1. View All Food Items");
                 System.out.println("2. Add Food Items");
                 System.out.println("3. Delete Food Item");

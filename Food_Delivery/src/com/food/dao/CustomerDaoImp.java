@@ -24,6 +24,7 @@ public class CustomerDaoImp implements CustomerDao {
 
         String query = "INSERT INTO customers VALUES (0,?, ?, ?, ?, ?)";
 
+        // interface 
         PreparedStatement ps = null;
         int res = 0;
 

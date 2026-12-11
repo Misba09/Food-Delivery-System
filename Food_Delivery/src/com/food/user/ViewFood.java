@@ -11,9 +11,9 @@ public class ViewFood {
 
         FoodDaoImp dao = new FoodDaoImp();
 
-        ArrayList<Food_Item> foodList = dao.getAllAvailableFood();
+        ArrayList<Food_Item> foodList = dao.getAllAvailableFood(); // List of food item it will return
 
-        System.out.println("\n===== AVAILABLE FOOD ITEMS =====");
+        System.out.println("\n>>> AVAILABLE FOOD ITEMS <<<");
 
         if (foodList.isEmpty()) {
 
